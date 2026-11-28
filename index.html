@@ -6,63 +6,94 @@
 <title>Zio&#x27;s Deli &amp; Heroes · Heroes & deli in Elmwood Village, Buffalo NY (sample)</title>
 <meta name="description" content="Private sample website for Zio&#x27;s Deli &amp; Heroes, 1055 Elmwood Ave, Buffalo NY. Not live and not official.">
 <meta name="robots" content="noindex,nofollow"><!-- private pitch mock: not for search engines -->
-<meta name="theme-color" content="#e0731a">
+<meta name="theme-color" content="#e2731a">
+<link rel="preload" href="assets/fonts/ZillaSlab-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/zios-deli.webp" as="image" type="image/webp">
+<script>document.documentElement.className+=' js'</script>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Zio's Deli & Heroes", "address": {"@type": "PostalAddress", "streetAddress": "1055 Elmwood Ave", "addressLocality": "Buffalo", "addressRegion": "NY", "postalCode": "14222"}, "telephone": "+17167256347"}</script>
 </head>
-<body>
-<div class="pitchbar"><b>Private preview</b> A sample site made for Zio&#x27;s Deli &amp; Heroes. Not live, not official. Photos are generated art until you approve your own.</div>
-<header class="site"><div class="wrap">
-  <a class="logo" href="#top" aria-label="Zio&#x27;s Deli &amp; Heroes home">Zio's</a>
-  <nav class="top" aria-label="Main"><a href="#menu">The heroes</a><a href="#catering">Catering</a><a href="#visit">Hours &amp; visit</a></nav>
-  <a class="btn primary sm" href="tel:+17167256347">📞 Call</a>
-</div></header>
+<body class="s-zios-deli">
+<div class="pitchbar"><b>Private preview</b> A sample site made for Zio&#x27;s Deli &amp; Heroes. Not live, not official. Art is generated until you approve your own photos.</div>
+<div class="topbar">
+ <header class="site"><div class="wrap"><a class="logo" href="#top" aria-label="Zio&#x27;s Deli &amp; Heroes home">Zio's<span class="chip716">716</span></a><nav class="top" aria-label="Main"><a href="#menu">The heroes</a><a href="#catering">Catering</a><a href="#visit">Hours &amp; visit</a></nav></div></header>
+ <nav class="actions" aria-label="Quick actions">
+  <a href="tel:+17167256347"><span class="ic">📞</span>Call<small>(716) 725-6347</small></a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=Zio%27s+Deli+%26+Heroes+1055+Elmwood+Ave+Buffalo+NY+14222" target="_blank" rel="noopener"><span class="ic">📍</span>Directions<small>1055 Elmwood Ave</small></a>
+  <a href="https://www.instagram.com/ziosdeli/" target="_blank" rel="noopener"><span class="ic">📷</span>Instagram<small>@ziosdeli</small></a>
+ </nav>
+</div>
 <main id="top">
-<section class="hero split"><div class="wrap">
-  <div>
-    <span class="badge" id="openBadge"><i></i><span id="openText">Heroes & deli</span></span>
-    <p class="eyebrow">Elmwood Village · Locally owned & operated</p>
-    <h1>Heroes worth <em>the line</em></h1>
-    <p class="lead">Cutlet heroes, hot honey and a big catering menu from a locally owned sandwich shop in the heart of Elmwood Village.</p>
-    <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span>4.6 on Google · 198 reviews</div>
-    <div class="cta"><a class="btn primary" href="tel:+17167256347">📞 Order: 725-6347</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=Zio%27s+Deli+%26+Heroes+1055+Elmwood+Ave+Buffalo+NY+14222" target="_blank" rel="noopener">📍 Directions</a><a class="btn alt" href="https://www.instagram.com/ziosdeli/" target="_blank" rel="noopener">Instagram @ziosdeli</a></div>
+<section class="hero"><div class="herogrid wrap">
+  <div class="copy">
+    <span class="badge in-up" id="openBadge" style="--d:0"><i></i><span id="openText">Heroes & deli</span></span>
+    <p class="eyebrow in-up" style="--d:1">Elmwood Village · 716 · Locally owned & operated</p>
+    <h1 aria-label="Heroes worth the line"><span class="w" style="--w:0">Heroes</span> <span class="w" style="--w:1">worth</span> <em><span class="w" style="--w:2">the</span> <span class="w" style="--w:3">line</span></em></h1>
+    <p class="lead in-up" style="--d:3">Cutlet heroes, hot honey and a big catering menu from a locally owned sandwich shop in the heart of Elmwood Village.</p>
+    <div class="rating in-up" style="--d:4"><span class="stars" aria-hidden="true">★★★★★</span>4.6 on Google · 198 reviews</div>
+    <div class="cta in-up" style="--d:5"><a class="btn" href="tel:+17167256347">📞 (716) 725-6347</a><a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=Zio%27s+Deli+%26+Heroes+1055+Elmwood+Ave+Buffalo+NY+14222" target="_blank" rel="noopener">📍 Directions</a><a class="btn ghost" href="https://www.instagram.com/ziosdeli/" target="_blank" rel="noopener">Instagram @ziosdeli</a></div>
+    <div class="hood in-up" style="--d:6"><span>Elmwood Village</span><span>Elmwood Ave</span><span>716</span></div>
   </div>
-  <div class="art" aria-hidden="true"><img src="assets/zios-deli.png" alt="" width="440" height="440"></div>
+  <div class="art" data-parallax="-0.08" style="transform:translateY(var(--py,0px))"><img src="assets/zios-deli.webp" alt="" width="720" height="505" fetchpriority="high"></div>
+</div>
+<div class="rail" aria-hidden="true"></div>
+<svg class="honey" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,0 H1200 V22 C1160,22 1150,30 1130,22 C1090,22 1070,30 1040,22 C990,22 970,30 930,22 C890,22 870,30 840,22 C790,22 770,30 730,22 C690,22 670,30 640,22 C590,22 570,30 530,22 C490,22 470,30 440,22 C390,22 370,30 330,22 C290,22 270,30 240,22 C190,22 170,30 130,22 C90,22 70,30 40,22 C20,22 10,24 0,22Z" fill="#f0a01f"/><g fill="#f0a01f"><rect class="hd" x="60" y="16" width="12" height="20" rx="8" style="--n:0"/><rect class="hd" x="178" y="16" width="15" height="33" rx="8" style="--n:1"/><rect class="hd" x="296" y="16" width="18" height="46" rx="8" style="--n:2"/><rect class="hd" x="414" y="16" width="12" height="59" rx="8" style="--n:3"/><rect class="hd" x="532" y="16" width="15" height="32" rx="8" style="--n:4"/><rect class="hd" x="650" y="16" width="18" height="45" rx="8" style="--n:5"/><rect class="hd" x="768" y="16" width="12" height="58" rx="8" style="--n:6"/><rect class="hd" x="886" y="16" width="15" height="31" rx="8" style="--n:7"/><rect class="hd" x="1004" y="16" width="18" height="44" rx="8" style="--n:8"/><rect class="hd" x="1122" y="16" width="12" height="57" rx="8" style="--n:9"/></g></svg>
+<div class="skywrap"><svg class="sky" viewBox="0 0 800 140" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path class="ln" pathLength="1" d="M0,130 H800"/><path class="ln" pathLength="1" d="M30,130 V60 L60.0,46 L90,60 V130"/><path class="ln" pathLength="1" d="M36,70 h6 M78,70 h6"/><path class="ln" pathLength="1" d="M36,86 h6 M78,86 h6"/><path class="ln" pathLength="1" d="M36,102 h6 M78,102 h6"/><path class="ln" pathLength="1" d="M36,118 h6 M78,118 h6"/><path class="ln" pathLength="1" d="M96,130 V38 H144 V130"/><path class="ln" pathLength="1" d="M102,48 h6 M132,48 h6"/><path class="ln" pathLength="1" d="M102,64 h6 M132,64 h6"/><path class="ln" pathLength="1" d="M102,80 h6 M132,80 h6"/><path class="ln" pathLength="1" d="M102,96 h6 M132,96 h6"/><path class="ln" pathLength="1" d="M102,112 h6 M132,112 h6"/><path class="ln" pathLength="1" d="M150,130 V70 H220 V130"/><path class="ln" pathLength="1" d="M156,80 h6 M208,80 h6"/><path class="ln" pathLength="1" d="M156,96 h6 M208,96 h6"/><path class="ln" pathLength="1" d="M156,112 h6 M208,112 h6"/><path class="ln" pathLength="1" d="M226,130 V46 H266 V130"/><path class="ln" pathLength="1" d="M240.0,46 V20 L246.0,-2 L252.0,20 V46"/><path class="ln" pathLength="1" d="M232,56 h6 M254,56 h6"/><path class="ln" pathLength="1" d="M232,72 h6 M254,72 h6"/><path class="ln" pathLength="1" d="M232,88 h6 M254,88 h6"/><path class="ln" pathLength="1" d="M232,104 h6 M254,104 h6"/><path class="ln" pathLength="1" d="M232,120 h6 M254,120 h6"/><path class="ln" pathLength="1" d="M280,130 V64 L308.0,50 L336,64 V130"/><path class="ln" pathLength="1" d="M286,74 h6 M324,74 h6"/><path class="ln" pathLength="1" d="M286,90 h6 M324,90 h6"/><path class="ln" pathLength="1" d="M286,106 h6 M324,106 h6"/><path class="ln" pathLength="1" d="M380,130 V90 H480 V130"/><path class="ln" pathLength="1" d="M392,90 V66 H468 V90"/><path class="ln" pathLength="1" d="M408,66 V40 H452 V66"/><path class="ln" pathLength="1" d="M420,40 V20 H440 V40"/><path class="ln" pathLength="1" d="M430,20 V4"/><path class="ln" pathLength="1" d="M400,130 V104 M420,130 V104 M440,130 V104 M460,130 V104"/><path class="ln" pathLength="1" d="M418,66 V48 M442,66 V48 M430,66 V48"/><path class="ln" pathLength="1" d="M510,130 V56 H560 V130"/><path class="ln" pathLength="1" d="M516,66 h6 M548,66 h6"/><path class="ln" pathLength="1" d="M516,82 h6 M548,82 h6"/><path class="ln" pathLength="1" d="M516,98 h6 M548,98 h6"/><path class="ln" pathLength="1" d="M516,114 h6 M548,114 h6"/><path class="ln" pathLength="1" d="M566,130 V74 L596.0,60 L626,74 V130"/><path class="ln" pathLength="1" d="M572,84 h6 M614,84 h6"/><path class="ln" pathLength="1" d="M572,100 h6 M614,100 h6"/><path class="ln" pathLength="1" d="M572,116 h6 M614,116 h6"/><path class="ln" pathLength="1" d="M640,130 V42 H684 V130"/><path class="ln" pathLength="1" d="M646,52 h6 M672,52 h6"/><path class="ln" pathLength="1" d="M646,68 h6 M672,68 h6"/><path class="ln" pathLength="1" d="M646,84 h6 M672,84 h6"/><path class="ln" pathLength="1" d="M646,100 h6 M672,100 h6"/><path class="ln" pathLength="1" d="M646,116 h6 M672,116 h6"/><path class="ln" pathLength="1" d="M700,130 V73.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M722,130 V73.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M744,130 V73.0 a9.0,9.0 0 0 1 18,0 V130"/></svg></div>
+</section>
+<div class="ticker" aria-hidden="true"><div class="tr"><span>Hot Boi</span><span class="dot">✦</span><span>Junior</span><span class="dot">✦</span><span>Frankie</span><span class="dot">✦</span><span>Weeze</span><span class="dot">✦</span><span>Catering</span><span class="dot">✦</span><span>Elmwood Ave</span><span class="dot">✦</span><span>716</span><span class="dot">✦</span><span>Hot Boi</span><span class="dot">✦</span><span>Junior</span><span class="dot">✦</span><span>Frankie</span><span class="dot">✦</span><span>Weeze</span><span class="dot">✦</span><span>Catering</span><span class="dot">✦</span><span>Elmwood Ave</span><span class="dot">✦</span><span>716</span><span class="dot">✦</span></div></div>
+
+<section class="block" id="menu"><div class="wrap"><p class="eyebrow" data-reveal>The heroes</p><h2 data-reveal style="--i:1">A few favorites</h2><p class="sub" data-reveal style="--i:2">From their online ordering menu. Full menu and prices: confirm with owner.</p><div class="cards"><div class="card" data-reveal style="--i:0"><h3>Hot Boi</h3><p>Chicken cutlet, burrata, hot honey, crushed red pepper and vodka sauce.</p></div><div class="card" data-reveal style="--i:1"><h3>Junior</h3><p>Grilled chicken, provolone, American, bleu cheese and Buffalo sauce.</p></div><div class="card" data-reveal style="--i:2"><h3>Frankie</h3><p>Chicken cutlet, mozzarella, broccoli rabe, balsamic and hot-pepper relish.</p></div><div class="card" data-reveal style="--i:3"><h3>Weeze</h3><p>Vegetarian: eggplant and mozzarella.</p></div><div class="card" data-reveal style="--i:4"><h3>Sides<span class="confirm">confirm with owner</span></h3><p>Hot honey mac salad and more.</p></div></div></div></section><section class="block alt-bg" id="catering"><div class="wrap"><p class="eyebrow" data-reveal>Catering</p><h2 data-reveal style="--i:1">Office lunch, party platters<span class="confirm">confirm with owner</span></h2><p class="sub" data-reveal style="--i:2">Zio's does catering. Guests mention caprese platters and sub orders for office parties. Catering menu and lead time: confirm with owner.</p></div></section>
+<section class="block" id="about"><div class="wrap story"><p class="eyebrow" data-reveal>About · Elmwood Village</p><h2 data-reveal style="--i:1">Elmwood Village's hero shop<span class="confirm">confirm with owner</span></h2><p data-reveal style="--i:2">Zio's calls itself a locally owned and operated sandwich shop in the heart of the Elmwood Village. Stop in for a hero Monday through Saturday, or reach out about catering.</p><p class="note" data-reveal>From ziosbuffalo.com and review sites. Confirm wording with owner.</p></div></section>
+<section class="block alt-bg" id="visit"><div class="wrap visit">
+  <div data-reveal><p class="eyebrow">Hours</p><h2>When to come by<span class="confirm">confirm with owner</span></h2>
+   <table class="hours" id="hoursBody"><tr data-d="1"><td>Monday</td><td>11am – 8pm</td></tr><tr data-d="2"><td>Tuesday</td><td>11am – 8pm</td></tr><tr data-d="3"><td>Wednesday</td><td>11am – 8pm</td></tr><tr data-d="4"><td>Thursday</td><td>11am – 8pm</td></tr><tr data-d="5"><td>Friday</td><td>11am – 8pm</td></tr><tr data-d="6"><td>Saturday</td><td>11am – 8pm</td></tr><tr data-d="0"><td>Sunday</td><td>Closed</td></tr></table><p class="note">Their site says 11am–7pm; Google and review sites say 8pm.</p></div>
+  <div data-reveal style="--i:2"><p class="eyebrow">Find us in Elmwood Village</p><h2>Visit</h2>
+   <div class="contact"><p><b>Zio&#x27;s Deli &amp; Heroes</b><br>1055 Elmwood Ave<br>Buffalo, NY 14222<br>Elmwood Village · 716</p><p><a href="tel:+17167256347">(716) 725-6347</a></p>
+    <div class="btns"><a class="btn" href="tel:+17167256347">📞 Call</a><a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=Zio%27s+Deli+%26+Heroes+1055+Elmwood+Ave+Buffalo+NY+14222" target="_blank" rel="noopener">📍 Directions</a><a class="btn ghost" href="https://www.instagram.com/ziosdeli/" target="_blank" rel="noopener">@ziosdeli</a></div></div>
+   <div class="mapbox"><iframe title="Map to Zio&#x27;s Deli &amp; Heroes" src="https://www.google.com/maps?q=1055+Elmwood+Ave+Buffalo+NY+14222&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>
 </div></section>
-<section class="block" id="menu"><div class="wrap"><p class="eyebrow">The heroes</p><h2>A few favorites</h2><p class="sub">From their online ordering menu. Full menu and prices: confirm with owner.</p><div class="cards"><div class="card"><h3>Hot Boi</h3><p>Chicken cutlet, burrata, hot honey, crushed red pepper and vodka sauce.</p></div><div class="card"><h3>Junior</h3><p>Grilled chicken, provolone, American, bleu cheese and Buffalo sauce.</p></div><div class="card"><h3>Frankie</h3><p>Chicken cutlet, mozzarella, broccoli rabe, balsamic and hot-pepper relish.</p></div><div class="card"><h3>Weeze</h3><p>Vegetarian: eggplant and mozzarella.</p></div><div class="card"><h3>Sides<span class="confirm">confirm with owner</span></h3><p>Hot honey mac salad and more.</p></div></div></div></section><section class="block" id="catering"><div class="wrap"><p class="eyebrow">Catering</p><h2>Office lunch, party platters<span class="confirm">confirm with owner</span></h2><p class="sub">Zio's does catering. Guests mention caprese platters and sub orders for office parties. Catering menu and lead time: confirm with owner.</p></div></section>
-<section class="block" id="about"><div class="wrap story"><p class="eyebrow">About</p><h2>Elmwood Village's hero shop<span class="confirm">confirm with owner</span></h2><p>Zio's calls itself a locally owned and operated sandwich shop in the heart of the Elmwood Village. Stop in for a hero Monday through Saturday, or reach out about catering.</p><p class="note">From ziosbuffalo.com and review sites. Confirm wording with owner.</p></div></section>
-<section class="block" id="visit"><div class="wrap visit">
-  <div><p class="eyebrow">Hours</p><h2>When to come by<span class="confirm">confirm with owner</span></h2>
-    <table class="hours" id="hoursBody"><tr data-d="1"><td>Monday</td><td>11am – 8pm</td></tr><tr data-d="2"><td>Tuesday</td><td>11am – 8pm</td></tr><tr data-d="3"><td>Wednesday</td><td>11am – 8pm</td></tr><tr data-d="4"><td>Thursday</td><td>11am – 8pm</td></tr><tr data-d="5"><td>Friday</td><td>11am – 8pm</td></tr><tr data-d="6"><td>Saturday</td><td>11am – 8pm</td></tr><tr data-d="0"><td>Sunday</td><td>Closed</td></tr></table>
-    <p class="note">Their site says 11am–7pm; Google and review sites say 8pm.</p></div>
-  <div><p class="eyebrow">Find us</p><h2>Visit</h2>
-    <div class="contact"><p><b>Zio&#x27;s Deli &amp; Heroes</b><br>1055 Elmwood Ave<br>Buffalo, NY 14222<br>Elmwood Village</p>
-      <p><a href="tel:+17167256347">(716) 725-6347</a></p>
-      <div class="btns"><a class="btn primary" href="tel:+17167256347">📞 Call</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=Zio%27s+Deli+%26+Heroes+1055+Elmwood+Ave+Buffalo+NY+14222" target="_blank" rel="noopener">📍 Directions</a><a class="btn alt" href="https://www.instagram.com/ziosdeli/" target="_blank" rel="noopener">@ziosdeli</a></div></div></div>
-</div></section>
-<section class="block" id="notes"><div class="wrap"><p class="eyebrow">For the owner</p><h2>To confirm before going live</h2>
-  <ul class="note" style="font-size:15.5px;line-height:1.7"><li>Hours (11–7 on their site vs 11–8 on Google)</li><li>Full menu, prices and sandwich names</li><li>Online ordering link to use (they have a Square store)</li><li>Catering menu and notice time</li><li>Real photos</li></ul>
-  <p class="note">Facts on this sample come from public sources: ziosbuffalo.com (tagline, phone, email); Online ordering page and Restaurantji (menu items); Google listing (4.6 / 198 reviews); Instagram @ziosdeli (seen in search results).</p></div></section>
+<section class="block" id="notes"><div class="wrap"><p class="eyebrow" data-reveal>For the owner</p><h2 data-reveal style="--i:1">To confirm before going live</h2>
+ <ul class="note" style="font-size:15.5px;line-height:1.7" data-reveal><li>Hours (11–7 on their site vs 11–8 on Google)</li><li>Full menu, prices and sandwich names</li><li>Online ordering link to use (they have a Square store)</li><li>Catering menu and notice time</li><li>Real photos</li></ul>
+ <p class="note">Facts on this sample come from public sources: ziosbuffalo.com (tagline, phone, email); Online ordering page and Restaurantji (menu items); Google listing (4.6 / 198 reviews); Instagram @ziosdeli (seen in search results).</p></div></section>
 </main>
-<footer class="site"><div class="wrap">
-  <div><div class="logo">Zio's</div><p>Heroes on Elmwood Ave.</p></div>
-  <div><b>Visit</b><br>1055 Elmwood Ave<br>Buffalo, NY 14222<br><a href="tel:+17167256347">(716) 725-6347</a></div>
-  <div><b>Follow</b><br><a href="https://www.instagram.com/ziosdeli/" target="_blank" rel="noopener">@ziosdeli</a></div>
-  <p class="credit"><b>Sample by Manu</b> · Prepared for Zio&#x27;s Deli &amp; Heroes · Not live. Not affiliated until approved by the owner. Facts marked "confirm with owner" are unverified.</p>
-</div></footer>
-<div class="callbar"><a class="btn primary" href="tel:+17167256347">📞 Call</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=Zio%27s+Deli+%26+Heroes+1055+Elmwood+Ave+Buffalo+NY+14222" target="_blank" rel="noopener">📍 Directions</a></div>
-<script>
-// "Open now" badge + today's row, computed in Buffalo time (America/New_York). Hours still need owner confirmation.
+<footer class="site"><div class="wrap"><div class="fgrid">
+ <div><div class="logo">Zio's<span class="chip716">716</span></div><p>Heroes on Elmwood Ave.<br>Proudly Buffalo. Made in Buffalo, NY.</p></div>
+ <div><b>Visit</b><br>1055 Elmwood Ave<br>Buffalo, NY 14222<br><a href="tel:+17167256347">(716) 725-6347</a></div>
+ <div><b>Follow</b><br><a href="https://www.instagram.com/ziosdeli/" target="_blank" rel="noopener">@ziosdeli</a></div>
+ <svg class="stamp" viewBox="0 0 140 140" role="img" aria-label="Made in Buffalo, New York, 716"><defs><path id="ring" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs>
+<circle cx="70" cy="70" r="64" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="70" cy="70" r="40" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4"/>
+<g class="stamp-ring"><text font-size="12.5" letter-spacing="3.1" fill="currentColor" font-weight="700"><textPath href="#ring" startOffset="0">MADE IN BUFFALO · NEW YORK · 716 · </textPath></text></g>
+<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M52,88 V66 a6,6 0 0 1 12,0 V88 M64,88 V62 a6,6 0 0 1 12,0 V88 M76,88 V66 a6,6 0 0 1 12,0 V88 M48,88 H92"/></g></svg>
+</div><p class="credit"><b>Sample by Manu</b> · Prepared for Zio&#x27;s Deli &amp; Heroes · Not live. Not affiliated until approved by the owner. Facts marked "confirm with owner" are unverified.</p></div>
+<div class="skywrap"><svg class="sky foot" viewBox="0 0 800 140" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path class="ln" pathLength="1" d="M0,130 H800"/><path class="ln" pathLength="1" d="M20,130 V79.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M42,130 V79.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M64,130 V79.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M86,130 V79.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M108,130 V79.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M22,70 V50 H124 V70"/><path class="ln" pathLength="1" d="M61.0,50 V40 H85.0 V50"/><path class="ln" pathLength="1" d="M124,58 L186,92 V130"/><path class="ln" pathLength="1" d="M20,64 H126"/><path class="ln" pathLength="1" d="M330,130 V90 H430 V130"/><path class="ln" pathLength="1" d="M342,90 V66 H418 V90"/><path class="ln" pathLength="1" d="M358,66 V40 H402 V66"/><path class="ln" pathLength="1" d="M370,40 V20 H390 V40"/><path class="ln" pathLength="1" d="M380,20 V4"/><path class="ln" pathLength="1" d="M350,130 V104 M370,130 V104 M390,130 V104 M410,130 V104"/><path class="ln" pathLength="1" d="M368,66 V48 M392,66 V48 M380,66 V48"/><path class="ln" pathLength="1" d="M250,130 V66 L273.0,52 L296,66 V130"/><path class="ln" pathLength="1" d="M256,76 h6 M284,76 h6"/><path class="ln" pathLength="1" d="M256,92 h6 M284,92 h6"/><path class="ln" pathLength="1" d="M256,108 h6 M284,108 h6"/><path class="ln" pathLength="1" d="M470,130 V52 H510 V130"/><path class="ln" pathLength="1" d="M476,62 h6 M498,62 h6"/><path class="ln" pathLength="1" d="M476,78 h6 M498,78 h6"/><path class="ln" pathLength="1" d="M476,94 h6 M498,94 h6"/><path class="ln" pathLength="1" d="M476,110 h6 M498,110 h6"/><path class="ln" pathLength="1" d="M512,130 V74 H546 V130"/><path class="ln" pathLength="1" d="M518,84 h6 M534,84 h6"/><path class="ln" pathLength="1" d="M518,100 h6 M534,100 h6"/><path class="ln" pathLength="1" d="M518,116 h6 M534,116 h6"/><path class="ln" pathLength="1" d="M560,130 V38 H610 V130"/><path class="ln" pathLength="1" d="M579.0,38 V12 L585.0,-10 L591.0,12 V38"/><path class="ln" pathLength="1" d="M566,48 h6 M598,48 h6"/><path class="ln" pathLength="1" d="M566,64 h6 M598,64 h6"/><path class="ln" pathLength="1" d="M566,80 h6 M598,80 h6"/><path class="ln" pathLength="1" d="M566,96 h6 M598,96 h6"/><path class="ln" pathLength="1" d="M566,112 h6 M598,112 h6"/><path class="ln" pathLength="1" d="M640,130 V80 H680 V130"/><path class="ln" pathLength="1" d="M646,90 h6 M668,90 h6"/><path class="ln" pathLength="1" d="M646,106 h6 M668,106 h6"/></svg></div></footer>
+<script>var HOURS=[null, [11, 20], [11, 20], [11, 20], [11, 20], [11, 20], [11, 20]];
 (function(){
-  var hours=[null, [11, 20], [11, 20], [11, 20], [11, 20], [11, 20], [11, 20]];
+ var de=document.documentElement,rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ // open badge + today's row (Buffalo time)
+ try{
   var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
-  var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[parts.find(function(p){return p.type==='weekday'}).value];
-  var h=parseInt(parts.find(function(p){return p.type==='hour'}).value,10)%24+parseInt(parts.find(function(p){return p.type==='minute'}).value,10)/60;
-  var row=document.querySelector('#hoursBody tr[data-d="'+wd+'"]'); if(row) row.classList.add('today');
-  var b=document.getElementById('openBadge'), t=document.getElementById('openText'), r=hours[wd];
-  if(r && h>=r[0] && h<r[1]){b.className='badge open';t.textContent='Open now';}
-  else if(r && h<r[0]){b.className='badge closed';t.textContent='Closed now · opens later today';}
-  else {b.className='badge closed';t.textContent='Closed now';}
+  var g=function(t){return parts.find(function(p){return p.type===t}).value};
+  var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g('weekday')],h=parseInt(g('hour'),10)%24+parseInt(g('minute'),10)/60;
+  var row=document.querySelector('#hoursBody tr[data-d="'+wd+'"]');if(row)row.classList.add('today');
+  var b=document.getElementById('openBadge'),t=document.getElementById('openText'),r=HOURS[wd];
+  if(r&&h>=r[0]&&h<r[1]){b.className='badge open';t.textContent='Open now';}
+  else if(r&&h<r[0]){b.className='badge closed';t.textContent='Closed now · opens later today';}
+  else{b.className='badge closed';t.textContent='Closed now';}
+ }catch(e){}
+ if(rm)return;
+ // scroll reveal
+ var els=[].slice.call(document.querySelectorAll('[data-reveal]'));
+ if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(el){io.observe(el)});
+ }else{els.forEach(function(el){el.classList.add('in')})}
+ // gentle parallax
+ var px=[].slice.call(document.querySelectorAll('[data-parallax]')),tick=false;
+ function upd(){tick=false;var y=window.scrollY;px.forEach(function(el){var s=parseFloat(el.getAttribute('data-parallax'));if(y<1400)el.style.setProperty('--py',(y*s).toFixed(1)+'px')})}
+ if(px.length)window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+ // pointer glow / tilt (desktop only)
+ var hero=document.querySelector('.hero');
+ if(hero&&matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--mx',((e.clientX-r.left)/r.width).toFixed(3));hero.style.setProperty('--my',((e.clientY-r.top)/r.height).toFixed(3))},{passive:true})}
 })();
 </script>
 </body>
